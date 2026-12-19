@@ -1,0 +1,140 @@
+<resources>
+    <string name="app_name">BlockPilot</string>
+    <string name="app_tagline">Real-time block scripting co-pilot</string>
+
+    <!-- Navigation -->
+    <string name="nav_live">Live</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Status Badges -->
+    <string name="status_idle">Idle</string>
+    <string name="status_sharing">Sharing</string>
+    <string name="status_paused">Paused</string>
+    <string name="status_analyzing">Analyzing</string>
+    <string name="status_error">Error</string>
+    <string name="status_key_ready">Key ready</string>
+    <string name="status_key_missing">Add API key</string>
+
+    <!-- Live Assist Screen -->
+    <string name="hero_title">See blocks. Get instant help.</string>
+    <string name="hero_subtitle">Share your screen from Scratch, Blockly, App Inventor, or Blueprints and let Gemini inspect every block live.</string>
+    <string name="action_start_share">Start Screen Share</string>
+    <string name="action_stop_share">Stop</string>
+    <string name="action_pause_share">Pause</string>
+    <string name="action_resume_share">Resume</string>
+    <string name="action_analyze_now">Analyze Frame</string>
+    <string name="action_pick_screenshot">Pick Screenshot</string>
+    <string name="action_ask_gemini">Ask</string>
+    <string name="action_open_settings">Open Settings</string>
+    <string name="action_copy_code">Copy</string>
+    <string name="action_copied">Copied to clipboard</string>
+    <string name="auto_analyze_label">Auto-analyze</string>
+    <string name="prompt_hint">Ask about a block, loop, or bug…</string>
+    <string name="quick_explain">Explain blocks</string>
+    <string name="quick_bugs">Find bugs</string>
+    <string name="quick_optimize">Optimize</string>
+    <string name="quick_code">To code</string>
+    <string name="no_key_banner_title">Gemini API key required</string>
+    <string name="no_key_banner_body">Enter your key in Settings to send screen frames to Gemini. Keys are encrypted on your device.</string>
+    <string name="waiting_for_analysis">Ready to analyze</string>
+    <string name="waiting_for_analysis_body">Start sharing your screen or pick a screenshot of your block script, then tap Analyze Frame.</string>
+    <string name="analyzing_blocks_title">Inspecting blocks…</string>
+    <string name="analyzing_blocks_body">Gemini is reading your block connections, variables, and control flow.</string>
+    <string name="section_blocks_detected">Blocks Breakdown</string>
+    <string name="section_issues">Issues &amp; Fixes</string>
+    <string name="section_suggestions">Next Steps</string>
+    <string name="section_equivalent_code">Equivalent Code</string>
+    <string name="section_live_preview">Captured Frame</string>
+    <string name="no_issues_detected">No obvious bugs found in this frame.</string>
+    <string name="follow_up_hint">Ask a follow-up about this frame…</string>
+    <string name="clear_preview">Clear frame</string>
+    <string name="dismiss_error">Dismiss</string>
+    <string name="error_no_api_key">Add your Gemini API key in Settings before analyzing frames.</string>
+    <string name="error_no_frame">No captured frame available yet. Start screen share or pick a screenshot.</string>
+    <string name="error_permission_denied">Screen capture permission was canceled.</string>
+    <string name="cd_hero_art">Block scripting visual diagram with AI scanner reticle</string>
+    <string name="cd_captured_frame">Latest captured screen frame preview</string>
+    <string name="cd_app_logo">BlockPilot app mark</string>
+    <string name="cd_clear_prompt">Clear prompt text</string>
+    <string name="cd_send_prompt">Send frame and prompt to Gemini</string>
+
+    <!-- History Screen -->
+    <string name="history_title">Analysis History</string>
+    <string name="history_search_hint">Search blocks, platforms, or tips…</string>
+    <string name="history_empty_title">No captures yet</string>
+    <string name="history_empty_body">Analyzed screen frames and Gemini explanations will appear here automatically.</string>
+    <string name="history_filter_all">All</string>
+    <string name="history_filter_bugs">Bugs Found</string>
+    <string name="history_filter_clean">Clean</string>
+    <string name="history_delete">Delete</string>
+    <string name="history_delete_confirm_title">Delete analysis?</string>
+    <string name="history_delete_confirm_body">This removes the saved explanation and thumbnail from your device.</string>
+    <string name="history_load_live">Inspect in Live</string>
+    <string name="cd_history_empty">Empty capture history illustration</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_delete_entry">Delete history entry</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_api">Gemini API Key</string>
+    <string name="settings_api_key_label">API Key</string>
+    <string name="settings_api_key_placeholder">AIza…</string>
+    <string name="settings_api_key_helper">Encrypted locally with Android Keystore (AES-256-GCM). Sent only via x-goog-api-key header to Google Gemini.</string>
+    <string name="settings_save_key">Save Key</string>
+    <string name="settings_test_key">Test Key</string>
+    <string name="settings_remove_key">Remove Key</string>
+    <string name="settings_paste_key">Paste</string>
+    <string name="settings_get_key">Get a key in AI Studio</string>
+    <string name="settings_key_saved">API key encrypted and saved.</string>
+    <string name="settings_key_removed">API key removed from device.</string>
+    <string name="settings_key_empty_error">Enter a Gemini API key first.</string>
+    <string name="settings_remove_confirm_title">Remove stored API key?</string>
+    <string name="settings_remove_confirm_body">Your encrypted Gemini API key will be permanently deleted from this device.</string>
+    <string name="settings_cancel">Cancel</string>
+    <string name="settings_confirm_remove">Remove</string>
+    <string name="settings_key_status_empty">No key configured</string>
+    <string name="settings_key_status_encrypted">Stored encrypted on device</string>
+    <string name="settings_testing_key">Testing connection…</string>
+    <string name="settings_section_model">Model &amp; Environment</string>
+    <string name="settings_model_label">Gemini Vision Model</string>
+    <string name="settings_environment_label">Block Scripting Platform</string>
+    <string name="settings_section_capture">Screen Capture</string>
+    <string name="settings_interval_label">Auto-analyze interval</string>
+    <string name="settings_quality_label">Frame resolution</string>
+    <string name="settings_skip_unchanged">Skip unchanged frames</string>
+    <string name="settings_skip_unchanged_desc">Avoid duplicate API calls when the blocks on screen have not changed.</string>
+    <string name="settings_save_history">Save analysis history</string>
+    <string name="settings_save_history_desc">Keep analyzed explanations and thumbnails locally on device.</string>
+    <string name="settings_clear_history">Clear All History</string>
+    <string name="settings_clear_history_confirm_title">Clear all history?</string>
+    <string name="settings_clear_history_confirm_body">All saved block analyses and thumbnails will be deleted.</string>
+    <string name="settings_history_cleared">History cleared.</string>
+    <string name="settings_section_appearance">Appearance</string>
+    <string name="settings_theme_label">Theme</string>
+    <string name="settings_section_notifications">Live Notification Controls</string>
+    <string name="settings_notifications_desc">During screen sharing, BlockPilot posts a persistent notification with quick Analyze and Stop buttons plus the latest block hint—no invasive screen overlay required.</string>
+    <string name="settings_enable_notifications">Grant Notification Permission</string>
+    <string name="settings_notifications_enabled">Notifications enabled</string>
+    <string name="cd_toggle_key_visibility">Toggle API key visibility</string>
+
+    <!-- Foreground Service Notification -->
+    <string name="notif_channel_name">Screen Share Assistant</string>
+    <string name="notif_channel_desc">Shows live screen capture status and real-time block scripting tips</string>
+    <string name="notif_title_sharing">BlockPilot is watching blocks</string>
+    <string name="notif_title_paused">BlockPilot capture paused</string>
+    <string name="notif_title_analyzing">Gemini is analyzing frame…</string>
+    <string name="notif_body_default">Tap Analyze to inspect blocks currently on screen.</string>
+    <string name="notif_action_analyze">Analyze</string>
+    <string name="notif_action_pause">Pause</string>
+    <string name="notif_action_resume">Resume</string>
+    <string name="notif_action_stop">Stop</string>
+
+    <!-- Model Labels -->
+    <string name="model_flash_25">Gemini 2.5 Flash</string>
+    <string name="model_flash_25_desc">Fast multimodal reasoning (Recommended)</string>
+    <string name="model_pro_25">Gemini 2.5 Pro</string>
+    <string name="model_pro_25_desc">Deep logic debugging for large block trees</string>
+    <string name="model_flash_20">Gemini 2.0 Flash</string>
+    <string name="model_flash_20_desc">Ultra-low latency frame inspection</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "BlockPilot",
+  "description": "Screen-sharing Gemini AI companion that captures your screen and gives real-time help for visual block scripting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
