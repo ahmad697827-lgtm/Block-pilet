@@ -8,6 +8,16 @@ enum class GeminiModel(
     val displayName: String,
     val subtitle: String,
 ) {
+    GEMINI_3_5_FLASH(
+        modelId = "gemini-3.5-flash",
+        displayName = "Gemini 3.5 Flash",
+        subtitle = "Newest fast model",
+    ),
+    GEMINI_3_5_FLASH_LITE(
+        modelId = "gemini-3.5-flash-lite",
+        displayName = "Gemini 3.5 Flash Lite",
+        subtitle = "Lightest and cheapest",
+    ),
     GEMINI_2_5_FLASH(
         modelId = "gemini-2.5-flash",
         displayName = "Gemini 2.5 Flash",
